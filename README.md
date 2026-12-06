@@ -88,13 +88,12 @@ print("This is my webserver")
 server_address=("",8000)
 httpd=HTTPServer(server_address,Myserver)
 httpd.serve_forever()
+
 ```
+
 # OUTPUT:
-<img width="1920" height="1080" alt="Screenshot (32)" src="https://github.com/user-attachments/assets/562d3010-05f4-4743-a342-a2bcc1ffa050" />
+![alt text](<Screenshot (32).png>)
 
-<img width="1920" height="1080" alt="Screenshot (33)" src="https://github.com/user-attachments/assets/6343a65c-2bcd-4a0b-a394-2a402e7c80c9" />
-
-
-
+![alt text](<Screenshot (33).png>)
 # RESULT:
 The program for implementing simple webserver is executed successfully.
